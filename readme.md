@@ -17,28 +17,25 @@ An AI-powered mock interview assistant that simulates real interview conversatio
 ---
 
 ##  Tech Stack
-
-* **Python**
-* **OpenAI GPT**
-* **SpeechRecognition**
-* **pyttsx3 (Text-to-Speech)**
-* **PyAudio**
-* **dotenv**
-* **LangChain (if used)**
+- **Language:** Python 3
+- **AI Model:** OpenAI GPT
+- **Speech Recognition:** SpeechRecognition
+- **Text-to-Speech:** pyttsx3
+- **Audio Processing:** PyAudio
+- **Environment Variables:** python-dotenv
+- **Data Storage:** JSON
 
 ---
 
 ##  Project Structure
 
 ```
-MockInterviewAgent/
+mock_interview_aiagent/
 │
-├── main.py              # Main application
-├── prompts.py           # Interview prompts
-├── utils.py             # Helper functions
-├── requirements.txt
-├── .env
-└── README.md
+├── main.py             # Main application logic
+├── questions.json      # Stores interview questions
+├── README.md           # Project documentation
+└── .idea/              # IDE configuration files
 ```
 
 *(Modify the structure if your project files are different.)*
@@ -88,18 +85,6 @@ python main.py
 5. GPT evaluates the response and asks the next question.
 6. The conversation continues naturally.
 7. At the end, the AI generates a detailed performance summary highlighting strengths, weaknesses, and improvement suggestions.
-
----
-
-##  Demo
-
-Add screenshots or a Loom video link here.
-
-Example:
-
-```
-https://www.loom.com/share/your-video-link
-```
 
 ---
 
