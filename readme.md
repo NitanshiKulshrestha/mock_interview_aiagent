@@ -47,13 +47,13 @@ mock_interview_aiagent/
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/MockInterviewAgent.git
+git clone https://github.com/NitanshiKulshrestha/mock_interview_aiagent.git
 ```
 
 Navigate to the project folder
 
 ```bash
-cd MockInterviewAgent
+cd MockInterview_aiagent
 ```
 
 Install dependencies
