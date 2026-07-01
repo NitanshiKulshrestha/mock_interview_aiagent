@@ -1,0 +1,7 @@
+google-genai
+gardio
+SpeechRecognition
+gTTS
+playsound
+python-dotenv
+pyaudio

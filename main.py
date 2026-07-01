@@ -4,8 +4,10 @@ import speech_recognition as sr
 from gtts import gTTS
 from playsound import playsound
 import os
+from dotenv import load_dotenv
+load_dotenv()
 
-client = genai.Client(api_key="Api key")
+client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
 def load_questions():
     with open("questions.json", "r") as file:
@@ -65,7 +67,7 @@ def speech_to_text():
 
 def speak(text):
     tts=gTTS(text=text, lang="en")
-    filename="voice.mp3"
+    filename = "voice.mp3"
 
     tts.save(filename)
     playsound(filename)
@@ -140,31 +142,6 @@ def interview_summary(all_feedback, average_score):
 
 
 
-questions= load_questions()
+questions = load_questions()
 user_response()
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
