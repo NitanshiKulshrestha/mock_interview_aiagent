@@ -10,53 +10,6 @@
     "Question": "What is the bias-variance tradeoff?",
     "ideal_answer": "Bias-variance tradeoff is the balance between a model's ability to fit training data (low bias) and generalize to unseen data (low variance). High bias means underfitting where the model is too simple. High variance means overfitting where the model memorizes training data. The goal is to find the sweet spot between both.",
     "keywords": ["underfitting", "overfitting", "generalization","model complexity", "training error", "test error"]
-  },
-  {
-    "id": 3,
-    "Question": "Explain how gradient descent works.",
-    "ideal_answer": "Gradient descent minimizes a loss function by iteratively updating model parameters in the direction opposite to the gradient. Learning rate controls the step size. Variants include SGD which uses one sample, Mini-batch which uses a subset, and Adam which uses adaptive learning rates.",
-    "keywords": ["loss function", "learning rate", "parameters", "gradient", "SGD", "mini-batch", "Adam", "convergence"]
-  },
-  {
-    "id": 4,
-    "Question": "What is cross-validation and why is it used?",
-    "ideal_answer": "Cross-validation especially k-fold splits data into k subsets, trains on k-1 folds and tests on the remaining one, repeated k times. It gives a more reliable estimate of model performance than a single train-test split and helps detect overfitting.",
-    "keywords": ["k-fold", "generalization", "model evaluation", "overfitting detection", "train-test split", "variance reduction"]
-  },
-  {
-    "id": 5,
-    "Question": "How do you handle class imbalance in a dataset?",
-    "ideal_answer": "Techniques include oversampling the minority class using SMOTE, undersampling the majority class, using class weights in the loss function, choosing appropriate metrics like F1 and AUC-ROC instead of accuracy, and ensemble methods like balanced random forest.",
-    "keywords": ["SMOTE", "oversampling", "undersampling", "class weights", "F1 score", "AUC-ROC", "imbalanced data", "precision", "recall"]
-  },
-  {
-    "id": 6,
-    "Question": "What is regularization? Explain L1 vs L2.",
-    "ideal_answer": "Regularization adds a penalty term to the loss function to prevent overfitting. L1 also called Lasso adds absolute value of weights and produces sparse models good for feature selection. L2 also called Ridge adds squared weights and shrinks all weights but keeps all features. ElasticNet combines both.",
-    "keywords": ["overfitting", "penalty", "L1", "L2", "Lasso", "Ridge", "ElasticNet", "sparsity", "feature selection", "weight shrinkage"]
-  },
-  {
-    "id": 7,
-    "Question": "How would you deploy an ML model to production?",
-    "ideal_answer": "Steps include serializing the model using pickle or ONNX, wrapping it in an API using FastAPI or Flask, containerizing with Docker, deploying on cloud platforms like AWS, GCP or Azure, adding monitoring for data drift and model degradation, and setting up CI/CD pipelines.",
-    "keywords": ["serialization", "FastAPI", "Flask", "Docker", "cloud deployment", "monitoring", "data drift", "CI/CD", "MLOps", "REST API"]
-  },
-  {
-    "id": 8,
-    "Question": "What is the difference between bagging and boosting?",
-    "ideal_answer": "Both are ensemble methods. Bagging such as Random Forest trains models in parallel on random subsets and averages results which reduces variance. Boosting such as XGBoost and AdaBoost trains models sequentially where each model corrects the previous one's errors which reduces bias. Boosting is generally more accurate but prone to overfitting.",
-    "keywords": ["ensemble", "Random Forest", "XGBoost", "AdaBoost", "parallel", "sequential", "variance", "bias", "weak learners"]
-  },
-  {
-    "id": 9,
-    "Question": "What is the difference between precision, recall, and F1 score?",
-    "ideal_answer": "Precision means of all predicted positives how many are actually positive. Recall means of all actual positives how many did we catch. F1 is the harmonic mean of both and is useful when classes are imbalanced. Use precision when false positives are costly like spam detection and recall when false negatives are costly like cancer detection.",
-    "keywords": ["precision", "recall", "F1", "harmonic mean", "false positive", "false negative", "confusion matrix", "imbalanced classes"]
-  },
-  {
-    "id": 10,
-    "Question": "What is feature engineering and why does it matter?",
-    "ideal_answer": "Feature engineering is the process of creating, transforming, or selecting input variables to improve model performance. It includes encoding categorical variables, scaling, creating interaction features, handling missing values, and dimensionality reduction. Good features often matter more than model choice.",
-    "keywords": ["encoding", "scaling", "normalization", "missing values", "interaction features", "PCA", "feature selection", "dimensionality reduction"]
   }
+
 ]
